@@ -1,0 +1,146 @@
+AUTOMOBILE LOSS NOTICE
+
+DATE: 01/15/2024
+
+POLICY NUMBER: AUTO-2024-001234
+CARRIER NAIC CODE: 12345
+LINE OF BUSINESS: Personal Auto
+
+INSURED INFORMATION
+NAME OF INSURED: Sarah Michelle Johnson
+INSURED'S MAILING ADDRESS: 789 Maple Drive, Suite 5B, Portland, OR 97201
+DATE OF BIRTH: 03/22/1985
+PHONE # HOME: (503) 555-0123
+PHONE # CELL: (503) 555-0124
+PRIMARY E-MAIL ADDRESS: sarah.johnson@email.com
+
+CONTACT INFORMATION
+NAME OF CONTACT: Sarah Michelle Johnson
+WHEN TO CONTACT: Weekdays 9 AM - 5 PM
+
+LOSS INFORMATION
+DATE OF LOSS: 01/10/2024
+TIME: 10:45 AM
+
+LOCATION OF LOSS
+STREET: 1500 NW Market Street
+CITY, STATE, ZIP: Portland, OR 97209
+COUNTRY: USA
+
+DESCRIPTION OF ACCIDENT:
+I was driving northbound on NW Market Street when a vehicle ran a red light 
+at the intersection of 15th Avenue and struck the driver's side of my vehicle. 
+The impact caused significant damage to the front left quarter panel, door, 
+and wheel well. Airbags deployed. I experienced minor neck discomfort but 
+declined ambulance transport. The other driver remained at the scene. 
+Police arrived and filed report #PDX-2024-001567.
+
+POLICE OR FIRE DEPARTMENT CONTACTED: Yes
+REPORT NUMBER: PDX-2024-001567
+
+INSURED VEHICLE INFORMATION
+YEAR: 2022
+MAKE: Honda
+MODEL: Accord
+TYPE: Sedan
+BODY: 4-Door
+V.I.N.: 1HGCV1F30MA123456
+PLATE NUMBER: ABC1234
+STATE: OR
+
+DRIVER'S NAME AND ADDRESS: Sarah Michelle Johnson
+(Same as insured - Check)
+DRIVER'S LICENSE NUMBER: OR12345678
+STATE: OR
+DATE OF BIRTH: 03/22/1985
+RELATION TO INSURED: Self
+PURPOSE OF USE: Commute to work
+
+DAMAGE INFORMATION
+DESCRIBE DAMAGE: 
+- Front left quarter panel crushed
+- Driver's door dented and misaligned
+- Left front wheel rim bent
+- Left front tire damaged
+- Side mirror broken
+- Airbags deployed
+- Paint scratches along left side
+
+ESTIMATE AMOUNT: $8,500.00
+WHERE CAN VEHICLE BE SEEN: Joe's Auto Body, 2000 SE Division St, Portland, OR
+WHEN CAN VEHICLE BE SEEN: Monday-Friday, 8 AM - 5 PM
+
+OTHER VEHICLE INFORMATION
+OTHER VEHICLE / PROPERTY DAMAGED: Yes
+
+YEAR: 2019
+MAKE: Toyota
+MODEL: RAV4
+V.I.N.: 2T3BFREV5KW123789
+PLATE NUMBER: XYZ9876
+STATE: OR
+
+DRIVER'S NAME AND ADDRESS: Michael Robert Thompson
+4521 SE Hawthorne Blvd
+Portland, OR 97215
+PHONE # CELL: (503) 555-9876
+PRIMARY E-MAIL ADDRESS: mthompson@email.com
+DRIVER'S LICENSE NUMBER: OR98765432
+DATE OF BIRTH: 07/15/1978
+
+OTHER INSURANCE ON VEHICLE
+CARRIER: State Farm Insurance
+POLICY NUMBER: SF-7654321-OR
+
+DESCRIBE DAMAGE: Front bumper cracked, hood dented, headlight broken
+ESTIMATE AMOUNT: $4,200.00
+
+WITNESSES
+1. Jennifer Lee Martinez
+   2100 NW Market Street, Portland, OR 97209
+   Phone: (503) 555-4567
+   Witness observed the collision from nearby coffee shop
+
+2. David Park
+   Phone: (503) 555-8901
+   Pedestrian who saw the other vehicle run the red light
+
+INJURED PERSONS
+NAME: Sarah Michelle Johnson (Insured)
+AGE: 38
+EXTENT OF INJURY: Minor neck discomfort, declined medical transport
+VEH: Insured Vehicle
+
+REMARKS:
+Weather was clear and dry at the time of accident. Road conditions were good.
+Traffic signal was functioning properly. Other driver admitted to not seeing 
+the red light due to distraction. Police cited the other driver for running 
+a red light and failure to yield right of way. Photos taken at scene.
+Copy of police report requested. Vehicle was towed to Joe's Auto Body 
+for assessment and repairs.
+
+ATTACHMENTS:
+- Photos of damage (10 images)
+- Police report (pending)
+- Tow receipt
+- Witness statements
+
+REPORTED BY: Sarah Michelle Johnson
+REPORTED TO: Insurance Company Claims Department
+DATE REPORTED: 01/10/2024
+TIME REPORTED: 2:30 PM
+
+AGENCY INFORMATION
+AGENCY NAME: Pacific Northwest Insurance Agency
+CONTACT: Robert Williams
+PHONE: (503) 555-2000
+E-MAIL: rwilliams@pnwinsurance.com
+AGENCY CUSTOMER ID: PNWI-2024-5678
+
+FRAUD WARNING: Any person who knowingly presents a false or fraudulent claim 
+for payment of a loss or benefit or knowingly presents false information in an 
+application for insurance is guilty of a crime and may be subject to fines and 
+confinement in prison.
+
+CLAIMANT SIGNATURE: Sarah Michelle Johnson
+DATE: 01/10/2024

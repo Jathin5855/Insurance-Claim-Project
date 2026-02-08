@@ -1,0 +1,120 @@
+AUTOMOBILE LOSS NOTICE
+
+DATE: 01/20/2024
+
+POLICY NUMBER: AUTO-2024-005678
+CARRIER NAIC CODE: 12345
+LINE OF BUSINESS: Personal Auto
+
+INSURED INFORMATION
+NAME OF INSURED: Robert James Martinez
+INSURED'S MAILING ADDRESS: 456 Oak Boulevard, Seattle, WA 98101
+DATE OF BIRTH: 05/10/1975
+PHONE # HOME: (206) 555-3456
+PHONE # CELL: (206) 555-3457
+PRIMARY E-MAIL ADDRESS: rmartinez@email.com
+
+LOSS INFORMATION
+DATE OF LOSS: 01/18/2024
+TIME: 6:45 PM
+
+LOCATION OF LOSS
+STREET: Interstate 5 Southbound, Mile Marker 165
+CITY, STATE, ZIP: Seattle, WA 98101
+
+DESCRIPTION OF ACCIDENT:
+Multi-vehicle collision during heavy rain. I was traveling southbound on I-5 
+when traffic suddenly stopped. I was able to brake safely, but the vehicle 
+behind me did not stop in time and rear-ended my vehicle at high speed. 
+The impact pushed my vehicle into the car ahead. A third vehicle then struck 
+the vehicle behind me. Total of 4 vehicles involved. Extensive damage to 
+front and rear of vehicle. Vehicle is not drivable. Emergency services responded. 
+Fire department used extraction equipment. I was transported to Harborview 
+Medical Center via ambulance with back and chest injuries from seatbelt.
+
+POLICE OR FIRE DEPARTMENT CONTACTED: Yes
+REPORT NUMBER: WSP-2024-008765
+
+INSURED VEHICLE INFORMATION
+YEAR: 2023
+MAKE: Tesla
+MODEL: Model S
+TYPE: Sedan
+V.I.N.: 5YJSA1E26MF123456
+PLATE NUMBER: TES123
+STATE: WA
+
+DRIVER'S NAME AND ADDRESS: Robert James Martinez
+(Same as insured)
+DRIVER'S LICENSE NUMBER: WA8765432
+RELATION TO INSURED: Self
+
+DAMAGE INFORMATION
+DESCRIBE DAMAGE:
+- Rear bumper completely destroyed
+- Trunk crushed, battery compartment exposed
+- Rear suspension damaged
+- Frame damage suspected
+- Front bumper damaged from secondary impact
+- Hood buckled
+- Electrical system compromised
+- Airbags deployed (front and rear)
+- All doors misaligned
+
+ESTIMATE AMOUNT: $52,000.00
+WHERE CAN VEHICLE BE SEEN: Tesla Service Center Seattle
+WHEN CAN VEHICLE BE SEEN: By appointment
+
+OTHER VEHICLES INVOLVED:
+
+VEHICLE 2 (Rear impact - at fault):
+YEAR: 2020
+MAKE: Ford
+MODEL: F-150
+DRIVER: Thomas Anderson
+PHONE: (206) 555-7890
+INSURANCE: Allstate Policy #ALL-987654
+
+VEHICLE 3 (Front impact):
+YEAR: 2021
+MAKE: BMW
+MODEL: X5
+DRIVER: Lisa Chen
+PHONE: (206) 555-2468
+
+VEHICLE 4 (Secondary rear impact):
+YEAR: 2018
+MAKE: Honda
+MODEL: Civic
+DRIVER: James Wilson
+
+INJURED PERSONS:
+1. Robert James Martinez (Insured) - Age 48
+   Extent: Back injury, chest contusions from seatbelt, transported to hospital
+   
+2. Thomas Anderson (Other driver) - Age 35
+   Extent: Neck injury, transported to hospital
+
+WITNESSES:
+Multiple witnesses - Washington State Patrol interviewed at scene
+
+REMARKS:
+Weather conditions: Heavy rain, low visibility
+Road conditions: Wet pavement
+Vehicle may be total loss due to extent of damage and suspected frame damage.
+Medical bills expected to exceed $15,000.
+Currently receiving treatment for back injury.
+Follow-up appointments scheduled.
+
+ATTACHMENTS:
+- Police report
+- Medical records (hospital)
+- Ambulance report
+- Photos of accident scene
+- Damage photos
+- Medical bills
+
+REPORTED BY: Robert James Martinez
+DATE REPORTED: 01/19/2024
+
+AGENCY CUSTOMER ID: SEA-2024-9012
