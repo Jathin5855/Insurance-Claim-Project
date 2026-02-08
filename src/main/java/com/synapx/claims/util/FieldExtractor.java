@@ -106,8 +106,15 @@ public class FieldExtractor {
         };
         String location = applyPatterns(text, patterns);
         if (location == null) {
-            String[] cityPatterns = {"CITY,\\s*STATE,\\s*ZIP[:\\s]+([^\\n]+)"};
-            location = applyPatterns(text, cityPatterns);
+            // Fallback: try a single-line "LOCATION OF LOSS: <address>" pattern
+            java.util.regex.Pattern fallback = java.util.regex.Pattern.compile(
+                "LOCATION\\s+OF\\s+LOSS[:\\s]+([^\\n]+)",
+                java.util.regex.Pattern.CASE_INSENSITIVE | java.util.regex.Pattern.MULTILINE
+            );
+            java.util.regex.Matcher m = fallback.matcher(text);
+            if (m.find()) {
+                location = m.group(1).trim();
+            }
         }
         return location;
     }
