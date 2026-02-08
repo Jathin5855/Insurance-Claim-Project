@@ -18,8 +18,7 @@ public class ClaimProcessingResult {
 
     public ClaimProcessingResult() {}
 
-    public ClaimProcessingResult(ClaimData extractedFields, List<String> missingFields,
-                                 String recommendedRoute, String reasoning) {
+    public ClaimProcessingResult(ClaimData extractedFields, List<String> missingFields,String recommendedRoute, String reasoning) {
         this.extractedFields = extractedFields;
         this.missingFields = missingFields;
         this.recommendedRoute = recommendedRoute;

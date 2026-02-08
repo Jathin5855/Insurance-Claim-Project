@@ -106,7 +106,13 @@ public class FieldExtractor {
         };
         String location = applyPatterns(text, patterns);
         if (location == null) {
-            // Fallback: try a single-line "LOCATION OF LOSS: <address>" pattern
+            // Preserve original city-style fallback
+            String[] cityPatterns = {"CITY,\\s*STATE,\\s*ZIP[:\\s]+([^\\n]+)"};
+            location = applyPatterns(text, cityPatterns);
+        }
+
+        if (location == null) {
+            // Additional fallback: try a single-line "LOCATION OF LOSS: <address>" pattern
             java.util.regex.Pattern fallback = java.util.regex.Pattern.compile(
                 "LOCATION\\s+OF\\s+LOSS[:\\s]+([^\\n]+)",
                 java.util.regex.Pattern.CASE_INSENSITIVE | java.util.regex.Pattern.MULTILINE
