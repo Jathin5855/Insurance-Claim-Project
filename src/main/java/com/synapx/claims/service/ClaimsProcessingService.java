@@ -41,8 +41,7 @@ public class ClaimsProcessingService {
     private final DocumentExtractor documentExtractor;
     private final FieldExtractor fieldExtractor;
     
-    public ClaimsProcessingService(DocumentExtractor documentExtractor, 
-                                  FieldExtractor fieldExtractor) {
+    public ClaimsProcessingService(DocumentExtractor documentExtractor, FieldExtractor fieldExtractor) {
         this.documentExtractor = documentExtractor;
         this.fieldExtractor = fieldExtractor;
     }
@@ -109,9 +108,7 @@ public class ClaimsProcessingService {
      * Classify claim and determine routing based on business rules
      * Rules are checked in priority order
      */
-    private RoutingResult classifyAndRoute(ClaimData claimData, 
-                                          List<String> missingFields, 
-                                          String documentText) {
+    private RoutingResult classifyAndRoute(ClaimData claimData, List<String> missingFields, String documentText) {
         List<String> reasons = new ArrayList<>();
         
         // Rule 1: Check for missing mandatory fields (highest priority)
