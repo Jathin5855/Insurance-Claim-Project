@@ -67,7 +67,6 @@ public class ClaimsProcessingService {
             
             // Step 2: Extract fields
             ClaimData claimData = fieldExtractor.extractFields(documentText);
-            log.info("Extracted ClaimData: {}", claimData);
             
             // Step 3: Validate and identify missing fields
             List<String> missingFields = identifyMissingFields(claimData);

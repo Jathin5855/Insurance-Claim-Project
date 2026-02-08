@@ -100,7 +100,6 @@ public class FieldExtractor {
     
     private String extractLocation(String text) {
         String[] patterns = {
-            "LOCATION\\s+OF\\s+LOSS[:\\s]+([^\\n]+)",
             "LOCATION\\s+OF\\s+LOSS[:\\s]*\\n?\\s*STREET[:\\s]+([^\\n]+)",
             "CITY,\\s*STATE,\\s*ZIP[:\\s]+([^\\n]+)",
             "Location[:\\s]+([^\\n]+(?:Street|Ave|Blvd|Road|Dr)[^\\n]*)"
