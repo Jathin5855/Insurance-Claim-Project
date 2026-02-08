@@ -1,4 +1,4 @@
-# Insurance Claims Processing Agent - Spring Boot
+# Insurance Claims Processing Agent 
 
 A production-ready Spring Boot REST API for processing FNOL (First Notice of Loss) insurance documents. This system extracts key information, validates data completeness, and intelligently routes claims based on business rules.
 
