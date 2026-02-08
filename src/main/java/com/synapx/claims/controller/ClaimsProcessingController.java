@@ -2,7 +2,8 @@ package com.synapx.claims.controller;
 
 import com.synapx.claims.model.ClaimProcessingResult;
 import com.synapx.claims.service.ClaimsProcessingService;
-import lombok.extern.slf4j.Slf4j;
+import org.slf4j.Logger;
+import org.slf4j.LoggerFactory;
 import org.springframework.http.HttpStatus;
 import org.springframework.http.MediaType;
 import org.springframework.http.ResponseEntity;
@@ -18,10 +19,10 @@ import java.nio.file.Paths;
 /**
  * REST Controller for Claims Processing API
  */
-@Slf4j
 @RestController
 @RequestMapping("/api/claims")
 public class ClaimsProcessingController {
+    private static final Logger log = LoggerFactory.getLogger(ClaimsProcessingController.class);
     
     private final ClaimsProcessingService claimsProcessingService;
     

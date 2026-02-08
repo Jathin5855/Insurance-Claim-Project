@@ -18,36 +18,36 @@ public class FieldExtractor {
      * Extract all fields from document text
      */
     public ClaimData extractFields(String documentText) {
-        ClaimData.ClaimDataBuilder builder = ClaimData.builder();
-        
+        ClaimData data = new ClaimData();
+
         // Policy Information
-        builder.policyNumber(extractPolicyNumber(documentText));
-        builder.policyholderName(extractPolicyholderName(documentText));
-        builder.effectiveDates(extractEffectiveDates(documentText));
-        
+        data.setPolicyNumber(extractPolicyNumber(documentText));
+        data.setPolicyholderName(extractPolicyholderName(documentText));
+        data.setEffectiveDates(extractEffectiveDates(documentText));
+
         // Incident Information
-        builder.dateOfLoss(extractDateOfLoss(documentText));
-        builder.timeOfLoss(extractTimeOfLoss(documentText));
-        builder.locationOfLoss(extractLocation(documentText));
-        builder.descriptionOfAccident(extractDescription(documentText));
-        
+        data.setDateOfLoss(extractDateOfLoss(documentText));
+        data.setTimeOfLoss(extractTimeOfLoss(documentText));
+        data.setLocationOfLoss(extractLocation(documentText));
+        data.setDescriptionOfAccident(extractDescription(documentText));
+
         // Involved Parties
-        builder.claimantName(extractClaimantName(documentText));
-        builder.driverName(extractDriverName(documentText));
-        builder.contactDetails(extractContactDetails(documentText));
-        
+        data.setClaimantName(extractClaimantName(documentText));
+        data.setDriverName(extractDriverName(documentText));
+        data.setContactDetails(extractContactDetails(documentText));
+
         // Asset Details
-        builder.assetType(extractAssetType(documentText));
-        builder.vehicleVin(extractVin(documentText));
-        builder.vehicleMakeModel(extractVehicleInfo(documentText));
-        builder.estimatedDamage(extractEstimatedDamage(documentText));
-        
+        data.setAssetType(extractAssetType(documentText));
+        data.setVehicleVin(extractVin(documentText));
+        data.setVehicleMakeModel(extractVehicleInfo(documentText));
+        data.setEstimatedDamage(extractEstimatedDamage(documentText));
+
         // Other Mandatory Fields
-        builder.claimType(extractClaimType(documentText));
-        builder.attachments(extractAttachments(documentText));
-        builder.initialEstimate(extractEstimatedDamage(documentText));
-        
-        return builder.build();
+        data.setClaimType(extractClaimType(documentText));
+        data.setAttachments(extractAttachments(documentText));
+        data.setInitialEstimate(extractEstimatedDamage(documentText));
+
+        return data;
     }
     
     private String extractPolicyNumber(String text) {

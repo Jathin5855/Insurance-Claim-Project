@@ -1,6 +1,7 @@
 package com.synapx.claims.util;
 
 import org.apache.pdfbox.pdmodel.PDDocument;
+import org.apache.pdfbox.Loader;
 import org.apache.pdfbox.text.PDFTextStripper;
 import org.springframework.stereotype.Component;
 
@@ -43,7 +44,7 @@ public class DocumentExtractor {
      * Extract text from PDF using Apache PDFBox
      */
     private String extractFromPdf(File file) throws IOException {
-        try (PDDocument document = PDDocument.load(file)) {
+        try (PDDocument document = Loader.loadPDF(file)) {
             PDFTextStripper stripper = new PDFTextStripper();
             return stripper.getText(document);
         }

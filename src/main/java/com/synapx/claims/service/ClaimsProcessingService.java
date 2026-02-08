@@ -5,8 +5,9 @@ import com.synapx.claims.model.ClaimProcessingResult;
 import com.synapx.claims.model.RoutingDecision;
 import com.synapx.claims.util.DocumentExtractor;
 import com.synapx.claims.util.FieldExtractor;
-import lombok.extern.slf4j.Slf4j;
 import org.springframework.stereotype.Service;
+import org.slf4j.Logger;
+import org.slf4j.LoggerFactory;
 
 import java.io.IOException;
 import java.util.ArrayList;
@@ -17,9 +18,9 @@ import java.util.List;
  * Service for processing insurance claims
  * Extracts fields, validates data, and routes claims based on business rules
  */
-@Slf4j
 @Service
 public class ClaimsProcessingService {
+    private static final Logger log = LoggerFactory.getLogger(ClaimsProcessingService.class);
     
     private static final double FAST_TRACK_THRESHOLD = 25000.0;
     
@@ -73,13 +74,13 @@ public class ClaimsProcessingService {
             // Step 4: Classify and route
             RoutingResult routingResult = classifyAndRoute(claimData, missingFields, documentText);
             
-            // Step 5: Build and return result
-            return ClaimProcessingResult.builder()
-                    .extractedFields(claimData)
-                    .missingFields(missingFields)
-                    .recommendedRoute(routingResult.getRoute().getDisplayName())
-                    .reasoning(routingResult.getReasoning())
-                    .build();
+                // Step 5: Build and return result
+                return new ClaimProcessingResult(
+                    claimData,
+                    missingFields,
+                    routingResult.getRoute().getDisplayName(),
+                    routingResult.getReasoning()
+                );
                     
         } catch (IOException e) {
             log.error("Error processing document: {}", e.getMessage());
