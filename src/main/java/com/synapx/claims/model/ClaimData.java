@@ -115,4 +115,27 @@ public class ClaimData {
 
     public Double getInitialEstimate() { return initialEstimate; }
     public void setInitialEstimate(Double initialEstimate) { this.initialEstimate = initialEstimate; }
+
+    @Override
+    public String toString() {
+        return "ClaimData{" +
+                "policyNumber='" + policyNumber + '\'' +
+                ", policyholderName='" + policyholderName + '\'' +
+                ", effectiveDates='" + effectiveDates + '\'' +
+                ", dateOfLoss='" + dateOfLoss + '\'' +
+                ", timeOfLoss='" + timeOfLoss + '\'' +
+                ", locationOfLoss='" + locationOfLoss + '\'' +
+                ", descriptionOfAccident='" + descriptionOfAccident + '\'' +
+                ", claimantName='" + claimantName + '\'' +
+                ", driverName='" + driverName + '\'' +
+                ", contactDetails=" + contactDetails +
+                ", assetType='" + assetType + '\'' +
+                ", vehicleVin='" + vehicleVin + '\'' +
+                ", vehicleMakeModel='" + vehicleMakeModel + '\'' +
+                ", estimatedDamage=" + estimatedDamage +
+                ", claimType='" + claimType + '\'' +
+                ", attachments=" + java.util.Arrays.toString(attachments) +
+                ", initialEstimate=" + initialEstimate +
+                '}';
+    }
 }
